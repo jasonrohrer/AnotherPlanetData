@@ -1,0 +1,1 @@
+VertDoorwayOutline 0 -6 -119 author=818439E626

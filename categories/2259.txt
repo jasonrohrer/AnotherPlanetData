@@ -1,0 +1,5 @@
+parentID=2259
+probSet
+numObjects=2
+2260 0.990000
+2258 0.010000
