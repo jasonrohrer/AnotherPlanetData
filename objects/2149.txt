@@ -29,7 +29,7 @@ creationSoundForce=0
 numSlots=0#timeStretch=1.000000
 slotSize=1.000000
 slotsLocked=0
-numSprites=4
+numSprites=5
 spriteID=1737
 pos=-1.000000,-38.000000
 rot=-0.125000
@@ -37,7 +37,7 @@ hFlip=0
 color=1.000000,1.000000,1.000000
 ageRange=-1.000000,-1.000000
 parent=-1
-invisHolding=0,invisWorn=0,behindSlots=0
+invisHolding=0,invisWorn=1,behindSlots=0
 invisCont=0
 spriteID=1116
 pos=1.000000,-33.000000
@@ -55,7 +55,16 @@ hFlip=0
 color=1.000000,1.000000,1.000000
 ageRange=-1.000000,-1.000000
 parent=-1
-invisHolding=0,invisWorn=0,behindSlots=0
+invisHolding=0,invisWorn=1,behindSlots=0
+invisCont=0
+spriteID=1737
+pos=-32.000000,-32.000000
+rot=0.000000
+hFlip=0
+color=1.000000,1.000000,1.000000
+ageRange=-1.000000,-1.000000
+parent=-1
+invisHolding=0,invisWorn=2,behindSlots=0
 invisCont=0
 spriteID=1478
 pos=-15.000000,-33.000000
@@ -74,4 +83,4 @@ numUses=1,1.000000
 useVanishIndex=-1
 useAppearIndex=-1
 pixHeight=0
-author=C6DE2B5BB6
+author=102CA969F5
