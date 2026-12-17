@@ -40,10 +40,10 @@ parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
 spriteID=733
-pos=0.000000,-22.000000
-rot=0.500000
+pos=1.000000,-20.000000
+rot=1.000000
 hFlip=0
-color=1.000000,0.794287,0.140845
+color=1.000000,0.729617,0.338028
 ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
