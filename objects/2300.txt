@@ -52,7 +52,7 @@ spriteID=1806
 pos=29.000000,-29.999996
 rot=-0.250000
 hFlip=0
-color=0.982199,0.985915,0.722079
+color=0.985915,0.841969,0.541559
 ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0

@@ -1,6 +1,6 @@
 id=2294
 Burnt Marshmallow of #origGrave
-containable=0
+containable=1
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3
 noFlip=0
@@ -23,7 +23,7 @@ clothing=n
 clothingOffset=0.000000,0.000000
 deadlyDistance=0
 useDistance=1
-sounds=563:0.250000,-1:0.0,568:0.250000,-1:0.0
+sounds=297:0.250000,-1:0.0,568:0.250000,-1:0.0
 creationSoundInitialOnly=0
 creationSoundForce=0
 numSlots=0#timeStretch=1.000000
