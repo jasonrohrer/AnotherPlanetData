@@ -1,5 +1,5 @@
 id=2366
-Fish Bowl Tiger Fish Feeding# EYE FRUIT 16 SEC
+Pet Tiger Fish Feeding# EYE FRUIT 16 SEC
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=3

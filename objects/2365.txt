@@ -1,5 +1,5 @@
 id=2365
-Table Fish Bowl Tiger Fish Happy #FED HAPPY 17SEC
+Pet Tiger Fish Fed #FED HAPPY 17SEC
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=0,minPickupAge=12
