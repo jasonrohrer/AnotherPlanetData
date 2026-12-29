@@ -7,7 +7,7 @@ noFlip=1
 sideAccess=0
 heldInHand=1
 blocksWalking=0,leftBlockingRadius=0,rightBlockingRadius=0,drawBehindPlayer=0
-mapChance=0.050000#biomes_1,2,3,4
+mapChance=0.050000#biomes_2,3
 heatValue=0
 rValue=0.000000
 person=0,noSpawn=0

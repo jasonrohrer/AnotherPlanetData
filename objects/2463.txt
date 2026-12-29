@@ -1,5 +1,5 @@
 id=2463
-Unnatural Soil Pile
+Mulch Compost Pile
 containable=0
 containSize=1.000000,vertSlotRot=0.000000
 permanent=1,minPickupAge=3
@@ -7,7 +7,7 @@ noFlip=0
 sideAccess=0
 heldInHand=0
 blocksWalking=0,leftBlockingRadius=0,rightBlockingRadius=0,drawBehindPlayer=0
-mapChance=0.080000#biomes_0
+mapChance=0.000000#biomes_0
 heatValue=0
 rValue=0.000000
 person=0,noSpawn=0
@@ -39,7 +39,7 @@ ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
-spriteID=595
+spriteID=1832
 pos=-16.000000,-31.000000
 rot=0.000000
 hFlip=0
@@ -48,11 +48,11 @@ ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
-spriteID=590
+spriteID=1832
 pos=6.000000,-30.000000
 rot=0.000000
 hFlip=0
-color=0.647887,0.100377,0.470525
+color=1.000000,0.478873,0.478873
 ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
@@ -66,10 +66,10 @@ ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
-spriteID=595
-pos=15.000000,-33.000000
+spriteID=1832
+pos=21.000000,-35.000000
 rot=0.000000
-hFlip=0
+hFlip=1
 color=1.000000,0.154930,0.726245
 ageRange=-1.000000,-1.000000
 parent=-1
@@ -84,7 +84,7 @@ ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
-spriteID=595
+spriteID=1832
 pos=-32.000000,-40.000000
 rot=0.000000
 hFlip=0
