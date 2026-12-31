@@ -101,4 +101,4 @@ numUses=0,1.000000
 useVanishIndex=-1
 useAppearIndex=-1
 pixHeight=249
-author=C6DE2B5BB6
+author=818439E626

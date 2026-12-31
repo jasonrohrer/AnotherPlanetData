@@ -39,7 +39,7 @@ ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
-spriteID=1845
+spriteID=1884
 pos=0.000000,0.000000
 rot=0.000000
 hFlip=1
@@ -48,7 +48,7 @@ ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
-spriteID=1845
+spriteID=1885
 pos=-37.000000,-22.000000
 rot=-0.250000
 hFlip=0
@@ -57,8 +57,8 @@ ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
-spriteID=1845
-pos=36.000000,-24.000000
+spriteID=1882
+pos=36.000000,-25.000000
 rot=0.250000
 hFlip=0
 color=1.000000,1.000000,1.000000
@@ -66,8 +66,8 @@ ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
-spriteID=1845
-pos=18.000000,31.000000
+spriteID=1885
+pos=23.000000,31.000000
 rot=0.125000
 hFlip=0
 color=1.000000,1.000000,1.000000
@@ -75,7 +75,7 @@ ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
-spriteID=1845
+spriteID=1883
 pos=-36.000000,21.000000
 rot=-0.125000
 hFlip=0
@@ -84,8 +84,8 @@ ageRange=-1.000000,-1.000000
 parent=-1
 invisHolding=0,invisWorn=0,behindSlots=0
 invisCont=0
-spriteID=1845
-pos=-14.000000,41.000000
+spriteID=1881
+pos=-12.000000,47.000000
 rot=-0.125000
 hFlip=0
 color=1.000000,1.000000,1.000000
@@ -101,4 +101,4 @@ numUses=1,1.000000
 useVanishIndex=-1
 useAppearIndex=-1
 pixHeight=85
-author=C6DE2B5BB6
+author=818439E626
